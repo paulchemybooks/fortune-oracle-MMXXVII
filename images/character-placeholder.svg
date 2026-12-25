@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="none"/>
+  <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="150" cy="105" r="55"/>
+    <path d="M110 70 L95 35 L135 55 M190 70 L205 35 L165 55"/>
+    <path d="M130 105 Q135 115 140 105 M160 105 Q165 115 170 105"/>
+    <path d="M140 130 Q150 140 160 130"/>
+    <path d="M90 250 Q95 185 150 175 Q205 185 210 250"/>
+    <path d="M115 190 L150 225 L185 190"/>
+    <path d="M150 225 L150 270"/>
+  </g>
+  <text x="150" y="292" fill="#fff" font-family="Georgia,serif" font-size="10" text-anchor="middle">REPLACE WITH YOUR GIF</text>
+</svg>

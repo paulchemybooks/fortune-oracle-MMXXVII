@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="gallery-page">
+
+  <main class="gallery-content">
+
+    <a href="wheel.html" class="gallery-back" aria-label="Back to the wheel">←</a>
+
+    <h1>The Gallery</h1>
+    <p class="gallery-intro">The symbols and the wheel</p>
+
+    <div class="gallery-grid">
+
+      <button class="gallery-item" data-title="Elusive Cat">
+  <span class="gallery-art">
+    <img src="images/elusive-cat.png" alt="Elusive Cat">
+  </span>
+</button>
+
+<button class="gallery-item" data-title="Silver Windmill">
+  <span class="gallery-art">
+    <img src="images/silver-windmill.png" alt="Silver Windmill">
+  </span>
+</button>
+
+<button class="gallery-item" data-title="Fleur-de-lis">
+  <span class="gallery-art">
+    <img src="images/fleur-de-lis.png" alt="Fleur-de-lis">
+  </span>
+</button>
+
+<button class="gallery-item" data-title="Moon Beetle">
+  <span class="gallery-art">
+    <img src="images/moon-beetle.png" alt="Moon Beetle">
+  </span>
+</button>
+
+<button class="gallery-item" data-title="Golden Dog">
+  <span class="gallery-art">
+    <img src="images/golden-dog.png" alt="Golden Dog">
+  </span>
+</button>
+
+<button class="gallery-item" data-title="Magician's Chalice">
+  <span class="gallery-art">
+    <img src="images/magicians-chalice.png" alt="Magician's Chalice">
+  </span>
+</button>
+
+<button class="gallery-item" data-title="Angel">
+  <span class="gallery-art">
+    <img src="images/angel.png" alt="Angel">
+  </span>
+</button>
+
+<button class="gallery-item" data-title="Infinite Hagelslag">
+  <span class="gallery-art">
+    <img src="images/infinite-hagelslag.png" alt="Infinite Hagelslag">
+  </span>
+</button>
+
+<button class="gallery-item" data-title="The Wheel">
+  <span class="gallery-art gallery-wheel-art">
+    <img src="images/wheel.svg" alt="Fortune wheel">
+  </span>
+</button>
+
+    </div>
+
+    <a href="wheel.html" class="gallery-return">← Back to the wheel</a>
+<footer class="gallery-footer">
+  © Paulchemy Books : Paul Psamkevich MMXXVII
+</footer>
+  </main>
+
+  <div class="gallery-lightbox" id="gallery-lightbox" aria-hidden="true">
+    <button class="gallery-close" id="gallery-close" aria-label="Close">×</button>
+    <div class="gallery-modal-content" id="gallery-modal-content"></div>
+    <p class="gallery-modal-title" id="gallery-modal-title"></p>
+  </div>
+
+  <script src="js/gallery.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Fortune</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="wheel-page">
+  <main class="wheel-content">
+    <a href="index.html" class="back" aria-label="Back">←</a>
+    <h1>Spin the wheel</h1>
+    <p class="instruction">Spin twice to discover your number</p>
+
+    <div class="wheel-stage">
+
+  <img id="first-image" class="symbol-image" alt="First symbol">
+
+  <div class="wheel-container">
+    <img src="images/pointer.png" class="pointer" alt="">
+    <img src="images/wheel.svg" alt="Fortune wheel" id="wheel">
+  </div>
+
+  <img id="second-image" class="symbol-image" alt="Second symbol">
+
+</div>
+
+    <button id="spin-button">Spin</button>
+
+    <div class="results" aria-live="polite">
+      <p id="first-result"></p>
+      <p id="second-result"></p>
+      <div id="fortune" class="fortune-number"></div>
+      <p id="book-hint"></p>
+    </div>
+    <a href="gallery.html" class="gallery-link">
+  <span>Explore the gallery</span>
+  <span class="gallery-arrow">→</span>
+</a>
+  </main>
+  <script src="js/wheel.js"></script>
+</body>
+</html>
